@@ -1,7 +1,7 @@
 The following list of enhancements is planned for development. These will be pulled into "issues" as they become close enough to assign to a particular release candidate, but are listed here for discussion and to keep the "issues" list relatively clean.
 
 
-###PRODUCER FOCUS
+### PRODUCER FOCUS
 + Abstract producer information form(s)
 + Processing facility information for products
 + Improve producer product sort order
@@ -16,7 +16,7 @@ The following list of enhancements is planned for development. These will be pul
 + Transition producer inventory to resemble basket ordering for incrementing and decrementing the quantities
 + Generalize categories and subcategories to an arbitrary hierarchy
 + Need to generalize producers_pending.php
-###CONSUMER FOCUS
+### CONSUMER FOCUS
 + Provide customizable email notification messages
 + Product ratings
 + Create ordering progress widget
@@ -29,10 +29,10 @@ The following list of enhancements is planned for development. These will be pul
 + Front end for producer availability NCDC
 + Create email form for member communications
 + Add direct quantity selection to shopping cart and integrate with basket opening
-###INSTITUTION FOCUS
+### INSTITUTION FOCUS
 + Institutional special sites NFC
 + Customer-driven bidding CLFC
-###ADMIN FOCUS
+### ADMIN FOCUS
 + Front-end for pickup site changes
 + Site version history
 + Create front end for how-heard options
@@ -44,7 +44,7 @@ The following list of enhancements is planned for development. These will be pul
 + Add notifications for changed products
 + Improve select paginator on member admin pages
 + Improve admin permission options
-###SOFTWARE FOCUS
+### SOFTWARE FOCUS
 + Write up user documentation
 + Revamp ledger for time-dependent queries with replaced_by consideration
 + Convert from HTMLDoc for PDF output KnowThyFood
@@ -56,16 +56,16 @@ The following list of enhancements is planned for development. These will be pul
 + Set up template for simple_modal headers and footers
 + Set up template for non-skinned pages
 + Add salt to password process
-###REPORTING
+### REPORTING
 + Tax reports
 + Report on item availability vs purchases
 + Create scheduling calendar widget
 + Logistics food miles
-###COLLABORATION
+### COLLABORATION
 + Connect sister sites
 + Demo site and ad hoc producer site
 + POS interface
-###BUGS AND UI
+### BUGS AND UI
 + Hide zero and negative inventory CLFC
 + Restrict producers from processing items until checked out
 + Group products by size for more compact display of multiple size options
