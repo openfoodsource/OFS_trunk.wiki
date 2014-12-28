@@ -16,6 +16,7 @@ The following list of enhancements is planned for development. These will be pul
 + Transition producer inventory to resemble basket ordering for incrementing and decrementing the quantities
 + Generalize categories and subcategories to an arbitrary hierarchy
 + Need to generalize producers_pending.php
+
 ### CONSUMER FOCUS
 + Provide customizable email notification messages
 + Product ratings
@@ -29,9 +30,11 @@ The following list of enhancements is planned for development. These will be pul
 + Front end for producer availability NCDC
 + Create email form for member communications
 + Add direct quantity selection to shopping cart and integrate with basket opening
+
 ### INSTITUTION FOCUS
 + Institutional special sites NFC
 + Customer-driven bidding CLFC
+
 ### ADMIN FOCUS
 + Front-end for pickup site changes
 + Site version history
@@ -44,6 +47,7 @@ The following list of enhancements is planned for development. These will be pul
 + Add notifications for changed products
 + Improve select paginator on member admin pages
 + Improve admin permission options
+
 ### SOFTWARE FOCUS
 + Write up user documentation
 + Revamp ledger for time-dependent queries with replaced_by consideration
@@ -56,15 +60,18 @@ The following list of enhancements is planned for development. These will be pul
 + Set up template for simple_modal headers and footers
 + Set up template for non-skinned pages
 + Add salt to password process
+
 ### REPORTING
 + Tax reports
 + Report on item availability vs purchases
 + Create scheduling calendar widget
 + Logistics food miles
+
 ### COLLABORATION
 + Connect sister sites
 + Demo site and ad hoc producer site
 + POS interface
+
 ### BUGS AND UI
 + Hide zero and negative inventory CLFC
 + Restrict producers from processing items until checked out
