@@ -2,33 +2,33 @@ The following list of enhancements is planned for development. These will be pul
 
 
 ###PRODUCER FOCUS
-+Abstract producer information form(s)
-+Processing facility information for products
-+Improve producer product sort order
-+Producer site selection NCDC
-+Larger image size limit
-+Revise product version control
-+Improve product-edit screen to show live display
-+Extend products to multiple categories
-+Extend products to combination orders
-+More options for labels
-+Product order min/max settings
-+Transition producer inventory to resemble basket ordering for incrementing and decrementing the quantities
-+Generalize categories and subcategories to an arbitrary hierarchy
-+Need to generalize producers_pending.php
++ Abstract producer information form(s)
++ Processing facility information for products
++ Improve producer product sort order
++ Producer site selection NCDC
++ Larger image size limit
++ Revise product version control
++ Improve product-edit screen to show live display
++ Extend products to multiple categories
++ Extend products to combination orders
++ More options for labels
++ Product order min/max settings
++ Transition producer inventory to resemble basket ordering for incrementing and decrementing the quantities
++ Generalize categories and subcategories to an arbitrary hierarchy
++ Need to generalize producers_pending.php
 ###CONSUMER FOCUS
-+Provide customizable email notification messages
-+Product ratings
-+Create ordering progress widget
-+Debug and integrate checkout process
-+Allow direct quantity input when ordering
-+Improve mobile interface
-+Ingredient lists for products
-+Create similar - products widget
-+Generate member-controllable email filters and integrate with software
-+Front end for producer availability NCDC
-+Create email form for member communications
-+Add direct quantity selection to shopping cart and integrate with basket opening
++ Provide customizable email notification messages
++ Product ratings
++ Create ordering progress widget
++ Debug and integrate checkout process
++ Allow direct quantity input when ordering
++ Improve mobile interface
++ Ingredient lists for products
++ Create similar - products widget
++ Generate member-controllable email filters and integrate with software
++ Front end for producer availability NCDC
++ Create email form for member communications
++ Add direct quantity selection to shopping cart and integrate with basket opening
 ###INSTITUTION FOCUS
 +Institutional special sites NFC
 +Customer-driven bidding CLFC
