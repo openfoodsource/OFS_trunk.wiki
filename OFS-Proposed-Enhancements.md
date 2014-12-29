@@ -1,6 +1,6 @@
 The following list of enhancements is planned for development. These will be pulled into "issues" as they become close enough to assign to a particular release candidate, but are listed here for discussion and to keep the "issues" list relatively clean.
 
-    Please link to individual pages for discussion of implementation details. Add content on those pages  (or edit if just to make clarification) to carry on the discussion.
+Please link to individual pages for discussion of implementation details. Add content on those pages  (or edit if just to make clarification) to carry on the discussion.
 
 
 ### PRODUCER FOCUS
@@ -35,7 +35,7 @@ The following list of enhancements is planned for development. These will be pul
 
 ### INSTITUTION FOCUS
 + Customer-driven bidding (CLFC, NFC)
-+ [Limit-Order-Cycle-By-Auth-Type](Limit order cycles by auth_type), e.g. customer, institution, etc (NFC)
++ [[Limit order cycles by auth_type|Limit-Order-Cycle-By-Auth-Type]], e.g. customer, institution, etc (NFC)
 
 ### ADMIN FOCUS
 + Front-end for pickup site changes
