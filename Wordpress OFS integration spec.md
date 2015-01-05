@@ -1,7 +1,7 @@
 This wiki page is to keep track of the design specs for better integrating Open Food Source (OFS) with Wordpress.org (WP.org)
 
 # Purpose
-Why do we want to integrate OFS and WP.org?
+_Why do we want to integrate OFS and WP.org?_
 So that together OFS and WP.org behave more as one website:
 * Save time integrating OFS theming with WP.org-based websites
 * Make it easier to (or even automate) keep the website (both WP.org and OFS) up-to-date and in-sync
@@ -14,7 +14,7 @@ So that together OFS and WP.org behave more as one website:
 * Dynamically display current and future OFS order cycle information on the WP.org homepage
 
 # Strategies
-Principles or proposals for how to accomplish the bullet points stated in the Purpose.
+_Principles or proposals for how to accomplish the bullet points stated in the Purpose._
 * Bridge between WP.org and OFS
   * Single WP.org-plugin (people install the plugin and choose which features they want to activate)
   * Various WP.org plugins (people install the plugins whose features they want)
@@ -25,4 +25,4 @@ Principles or proposals for how to accomplish the bullet points stated in the Pu
 * Google calendar or OFS internal calendar widget feed
 
 # Solutions
-These are the finished integration projects we've decided to develop
+_These are the finished integration projects we've decided to develop_
