@@ -14,6 +14,7 @@ So that together OFS and WP.org behave more as one website:
 * Dynamically display current and future OFS order cycle information on the WP.org homepage
 
 # Strategies
+Principles or proposals for how to accomplish the bullet points stated in the Purpose.
 * Bridge between WP.org and OFS
   * Single WP.org-plugin (people install the plugin and choose which features they want to activate)
   * Various WP.org plugins (people install the plugins whose features they want)
@@ -22,3 +23,6 @@ So that together OFS and WP.org behave more as one website:
   * can we find an example of another project that uses this strategy (e.g., a separate piece of web-based software that also operates within WP.org as as plugin)?
 * Either OFS pulls info from WP.org or WP.org pulls info from OFS
 * Google calendar or OFS internal calendar widget feed
+
+# Solutions
+These are the finished integration projects we've decided to develop
