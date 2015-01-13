@@ -63,6 +63,7 @@ Please link to individual pages for discussion of implementation details. Add co
 + Set up template for simple_modal headers and footers
 + Set up template for non-skinned pages
 + Add salt to password process
++ Incorporate password strength-checker (See http://rumkin.com/tools/password/passchk.php)
 
 ### REPORTING
 + Tax reports
